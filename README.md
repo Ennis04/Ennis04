@@ -2,6 +2,7 @@
  
 <p align="center">I'm a final-year Computer Science student at Universiti Teknologi Malaysia, in Graphics and Multimedia Software.<br />
 I build games, maps, websites and robots. Graphics programming first, then the web, and lately a lot of AI.</p>
+<p align="center">🎮 <b>Play with my portfolio: <a href="https://ennislam.com/">ennislam.com</a></b></p>
  
 <p align="center"> <img src="https://github.com/Ennis04/Ennis04/assets/148412826/81ad18e0-078e-49f2-ad7f-202b40cf2097" alt="" height="230" width="240" /></p>
  
